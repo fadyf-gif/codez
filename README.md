@@ -3,7 +3,7 @@
 A separate Android app (`com.yuta4k.companion`) that adds subtitle search and offline downloads for a Yuta / Xtream-style IPTV account.
 It does **not** modify, replace or depend on the original Yuta4K APK, so the original login, Live TV, VOD and playback keep working untouched.
 
-> STATUS: source only. It was written without access to the Android SDK or Gradle repositories, so it has **not** been compiled, signed or run.
+> STATUS: source only. It was written without access to the Android SDK or Gradle repositories, so it has **not been compiled, signed or run**.
 > Expect to fix a few compile errors on first build, then run the test checklist below on a real tablet with your account.
 
 ## Build
